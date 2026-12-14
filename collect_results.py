@@ -1,4 +1,4 @@
-﻿"""Recompute reference validation and export measured report material."""
+"""Recompute reference validation and export measured report material."""
 import contextlib
 import hashlib
 import json
@@ -34,6 +34,10 @@ def main():
             'numpy': np.__version__,
             'source_sha256': {n:hashlib.sha256((ROOT/n).read_bytes()).hexdigest() for n in ['image_encoder.py','text_encoder.py','clip.py','test.py']},
         }
+    text_results = lab.text_to_image('ice cream', top_k=3)
+    image_results = lab.image_to_text(ROOT / 'demo_data' / lab.gallery[0]['image'], top_k=3)
+    lab.save(text_results, out / 'text_query_icecream')
+    lab.save(image_results, out / 'image_query_pair01')
     scores = lab.model.similarity(lab.images, lab.texts)
     np.savez(out/'embeddings.npz',images=lab.images,texts=lab.texts,similarity=scores)
     records=[]

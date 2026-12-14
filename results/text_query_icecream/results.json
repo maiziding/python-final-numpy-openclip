@@ -1,0 +1,26 @@
+[
+  {
+    "score": 0.704256534576416,
+    "article_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_0001e992-dc11-5150-88f8-950f63d314c1.jpg",
+    "caption": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas.",
+    "headline": "Celebrating America, Scoop by Frosty Scoop",
+    "url": "https://www.nytimes.com/2019/07/02/dining/ice-cream-shops.html"
+  },
+  {
+    "score": 0.5239156484603882,
+    "article_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+    "caption": "According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million.",
+    "headline": "Weekend Auto Calendar: Pebble, Pebble Everywhere",
+    "url": "https://www.nytimes.com/2014/08/16/automobiles/weekend-auto-calendar-pebble-pebble-everywhere.html"
+  },
+  {
+    "score": 0.498286634683609,
+    "article_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_004e0475-5158-5a31-b045-b22dd52f5fbd.jpg",
+    "caption": "Hatch, a modern maternity shop on Bleecker Street.",
+    "headline": "Millennial Moms-to-Be Don't Hide the Bump",
+    "url": "https://www.nytimes.com/2018/01/31/fashion/maternity-fashion-millennial-pregnancy-hatch.html"
+  }
+]

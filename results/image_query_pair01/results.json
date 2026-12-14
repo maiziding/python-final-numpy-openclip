@@ -1,0 +1,26 @@
+[
+  {
+    "score": 0.7769127488136292,
+    "article_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_01dd13ff-83c5-58ce-a321-018c6ae986e5.jpg",
+    "caption": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett.",
+    "headline": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+    "url": "https://www.nytimes.com/2018/10/04/arts/design/naomi-watts-show-us-your-wall.html"
+  },
+  {
+    "score": 0.6760563850402832,
+    "article_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+    "caption": "A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh.",
+    "headline": "Preserving the Past for Museum Visitors of the Future",
+    "url": "https://www.nytimes.com/2019/10/23/arts/design/museum-conservators-public.html"
+  },
+  {
+    "score": 0.6449443101882935,
+    "article_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034",
+    "image": "D:\\codex的内容\\python-final-openclip\\demo_data\\images\\n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+    "caption": "\"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art.",
+    "headline": "Met Museum Plans Michelangelo Exhibition",
+    "url": "https://www.nytimes.com/2017/05/08/arts/design/met-museum-michelangelo-exhibition.html"
+  }
+]
