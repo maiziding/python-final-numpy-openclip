@@ -1,0 +1,27 @@
+{
+  "image_max_abs_error": 4.172325134277344e-07,
+  "text_max_abs_error": 2.384185791015625e-07,
+  "image_shape": [
+    10,
+    512
+  ],
+  "text_shape": [
+    10,
+    512
+  ],
+  "image_norm_max_error": 5.960464477539063e-08,
+  "text_norm_max_error": 5.960464477539063e-08,
+  "symmetric_loss": 1.2921942248535493e-05,
+  "curated_cases_passed": 10,
+  "gallery_size": 10,
+  "scope": "Ten teacher-curated successes, not full-dataset accuracy",
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "source_sha256": {
+    "image_encoder.py": "5c5e0086f41f1e08015aaec56b7c5ecdea1a6c8073a6287277ed5bb96e6c3743",
+    "text_encoder.py": "eb9ab2502d44e7d711f5e6f78c71f35d5b08c1e698f00d674e9142b25cc73161",
+    "clip.py": "c915d8f611944ab0b283e32455e2f89ed9f75003df8b3cd6eb5116173a92797b",
+    "test.py": "78d305a3e55592e6dca6feb658ab3d121e0a339076acee7d75ef021716837f99"
+  },
+  "elapsed_seconds_including_load_and_checks": 20.347040699998615
+}

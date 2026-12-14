@@ -1,0 +1,6 @@
+openclip.npz
+__pycache__/
+*.pyc
+
+verification*.log
+
